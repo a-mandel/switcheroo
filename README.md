@@ -4,6 +4,10 @@ Hands free Claude in Chrome: dictation, read aloud, a switchboard for every Clau
 
 Install or update: open [switcheroo.user.js](https://raw.githubusercontent.com/a-mandel/switcheroo/main/switcheroo.user.js) with Tampermonkey installed. Tampermonkey keeps it current from this repo on its own. Say "update Switcheroo" to check right away.
 
+## Read this page (9.9.28)
+
+Say "read this page" or "read the article" in any Claude tab, and Kokoro reads the last page you clicked into: the headline and the story only. Menus, ads, tickers, photo captions, Also Read and related links, summary boxes, bylines, tags and share bars are skipped. "Stop" ends it, a squeeze pauses it, and it waits its turn like any reply. On the page itself, the Tampermonkey menu has Read this page aloud and Stop reading this page. Kokoro only: an article never spends ElevenLabs credits. A page opened before the update needs one reload.
+
 ## Kokoro, a free voice on your Mac (9.9.27)
 
 Kokoro is an open source voice engine that runs on your Mac, so replies and Switchboard lines speak without spending ElevenLabs credits. Set it up once in Terminal; it starts at every login:
