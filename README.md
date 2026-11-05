@@ -4,6 +4,12 @@ Hands free Claude in Chrome: dictation, read aloud, a switchboard for every Clau
 
 Install or update: open [switcheroo.user.js](https://raw.githubusercontent.com/a-mandel/switcheroo/main/switcheroo.user.js) with Tampermonkey installed. Tampermonkey keeps it current from this repo on its own. Say "update Switcheroo" to check right away.
 
+## Your Read aloud quiets videos, and a click no longer cuts a reading (9.9.29)
+
+Press Claude's Read aloud yourself and other tabs behave exactly as they do for a reading Switcheroo starts: YouTube pauses, sports turn down, for as long as it plays, even on Hold. Long readings stay quiet the whole way; before, a video could come back about 20 seconds in.
+
+Click, scroll or type in another chat while one is reading and the reading plays to its end. The floor (mic, AirPods press) moves to the chat you clicked, the old one keeps talking and keeps videos down until it finishes. A squeeze, "stop", or pressing Read aloud in the new chat cuts it off. Moving by voice or by press still hands the reading over as before.
+
 ## Read this page (9.9.28)
 
 Say "read this page" or "read the article" in any Claude tab, and Kokoro reads the last page you clicked into: the headline and the story only. Menus, ads, tickers, photo captions, Also Read and related links, summary boxes, bylines, tags and share bars are skipped. "Stop" ends it, a squeeze pauses it, and it waits its turn like any reply. On the page itself, the Tampermonkey menu has Read this page aloud and Stop reading this page. Kokoro only: an article never spends ElevenLabs credits. A page opened before the update needs one reload.
