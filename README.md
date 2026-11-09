@@ -4,6 +4,10 @@ Hands free Claude in Chrome: dictation, read aloud, a switchboard for every Clau
 
 Install or update: open [switcheroo.user.js](https://raw.githubusercontent.com/a-mandel/switcheroo/main/switcheroo.user.js) with Tampermonkey installed. Tampermonkey keeps it current from this repo on its own. Say "update Switcheroo" to check right away.
 
+## Speakers get silence (9.9.30)
+
+Switcheroo keeps HQ and the floor chat awake for the AirPods press with a 30 Hz hum far below hearing. On speakers that hum ran from two places at once, under all your Mac audio, and showed up as crackle and buzz. Now the hum plays only when the output is earbuds or headphones; on speakers both go fully silent. Plug earbuds in or out and it switches on its own. The mic watcher also keeps echo cancellation on, so speaker playback isn't heard as you.
+
 ## Your Read aloud quiets videos, and a click no longer cuts a reading (9.9.29)
 
 Press Claude's Read aloud yourself and other tabs behave exactly as they do for a reading Switcheroo starts: YouTube pauses, sports turn down, for as long as it plays, even on Hold. Long readings stay quiet the whole way; before, a video could come back about 20 seconds in.
