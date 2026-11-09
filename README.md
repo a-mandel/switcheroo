@@ -4,6 +4,10 @@ Hands free Claude in Chrome: dictation, read aloud, a switchboard for every Clau
 
 Install or update: open [switcheroo.user.js](https://raw.githubusercontent.com/a-mandel/switcheroo/main/switcheroo.user.js) with Tampermonkey installed. Tampermonkey keeps it current from this repo on its own. Say "update Switcheroo" to check right away.
 
+## No more Bluetooth crackle from the mic watcher (9.9.31)
+
+The stream Switcheroo opens to measure your voice level now turns off echo cancellation. With it on, macOS rerouted Bluetooth speakers every time the mic went hot, which crackled. Claude's own dictation still causes one short crackle when it opens on Bluetooth.
+
 ## Speakers get silence (9.9.30)
 
 Switcheroo keeps HQ and the floor chat awake for the AirPods press with a 30 Hz hum far below hearing. On speakers that hum ran from two places at once, under all your Mac audio, and showed up as crackle and buzz. Now the hum plays only when the output is earbuds or headphones; on speakers both go fully silent. Plug earbuds in or out and it switches on its own. The mic watcher also keeps echo cancellation on, so speaker playback isn't heard as you.
