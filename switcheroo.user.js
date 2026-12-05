@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Claude Hands Free Text Mode
 // @namespace    andre.mandel
-// @version      9.9.32
+// @version      9.9.33
 // @description  Hands free dictation and read aloud for claude.ai, an agenda review player, and the Switchboard: a traffic light tile for every Claude tab, chimes when a chat needs you, voice commands to move between chats, and a squeeze to allow once. 7.9: ballot cards by voice, and Swipe Deck hands free. 8.0: Hold stops every response in every tab until you resume, and screen mode has a control panel. 8.1: Switcheroo. Screen mode (HQ) answers approvals and question cards with a click, runs the Swipe Deck over the pie, glows the sentence being read, and the pie's center plays and pauses everything; arriving in a chat reads its last reply. 8.3: videos in other tabs pause while you and Claude talk, and play on in the quiet. 8.7: HQ takes files and typing, and updates Claude sends mid task are read as they land. 8.8: one model for every open chat, by voice ("all chats to Sonnet") or from the HQ model pills. 8.9: Boot. The Switcheroo Chrome launcher opens HQ with your 10 most recent chats behind it and the mic ready, no clicks; or say "boot up". 8.9.1: "stop, new chat in Alder" works: a lead in no longer hides a command, and new chat finds every project, not just the sidebar. 8.9.2: the mic bell is now the Long bell, struck three times so the AirPods can't clip it. 8.9.3: Retro, a third HQ look: sunset sky, a neon floor rolling toward you, chrome type. Click Look on the control panel, or say "retro look". 9.0: Chief of Staff joins HQ as the COS wedge and panel, and a fourth look, night drive, from the board. Say chief for the brief, what needs me for Start Here, done two to close a thread, undo to reopen it. 9.0.1: fifty looks. Each push of Look steps to the next one (right click goes back); say "next look", "previous look", "random look" or a look by name. And "next, over" heard as "next server" still jumps. 9.1: the CHxTLD Outbox joins HQ as the OUT wedge, and a click opens your drafts over the pie to read and edit; edits save back to the Outbox. Say "outbox" to hear them, "read draft two" to hear one. Nothing sends from HQ. 9.2: a View pill with eleven ways to draw your chats, a Look pill with a picker and favorites, two hand sketched looks, and Chief of Staff one tap away with Open chat on every Start Here card. 9.3: looks run dark to light, so stepping never jumps from black to white, and a change fades instead of cutting. Retro Sky, a retro futurist look whose sky follows the time of day. Follow the clock picks from your favorites by daylight; say "follow the clock". 9.4: a second Outbox, ANDRÉ MANDEL, on its own letterhead beside the CHxTLD one, both one tap away on the pill rail ("mandel outbox"); and ten new looks: Trace, Marker, Charcoal, Chalkboard, Funnies, Space Opera, Overdrive, Dime Novel, Desert Neon, Bunker. 9.4.1: Chief of Staff wears HQ's look; Night drive keeps the board's own. 9.4.3: the model pills sit in the control panel's header, so nothing falls off the bottom of HQ, and a short window scales HQ down instead of cutting it off. 9.5: HQ holds the AirPods press, so the chats window can be minimized. 9.6: double press is a new chat in this project, triple press is the next chat waiting. 9.7: a voice per project: Mississippi Nikola, Walsh Hank, Haynes Jamieson, Kelly Samantha, and Eleanor for any other chat. 9.7.1: the natural ElevenLabs model, normal speed, and HQ's own lines keep your old voice. 9.7.2: mic sound 22, Voices: a woman's voice says one of 24 short lines when the mic opens, a different one each time. 9.7.3: every chat back to Annika; per project voices are off until you add one. 9.7.4: one voice everywhere, picked from your ElevenLabs library by name. 9.9.4: mute, a fourth rule for sites whose player hides from Switcheroo; with the Switcheroo Tabs extension the whole tab mutes while we talk. 9.9.5: the Outboxes open only when you tap their pills, and an ElevenLabs refusal says why and which key. 9.9.6: the voice never reads code, the gray tool and status lines, tables, paths, file names or raw links, and replies stop after the first paragraph (about 60 words) to ask "Keep going?"; yes for the rest, no or silence to stop. 9.9.7: one voice. Only ElevenLabs talks: the Mac voice and Claude's own read aloud no longer step in when ElevenLabs fails (a line shows on screen instead), and a talk lock across every Claude tab and HQ means nothing starts while something else is speaking. Backup voices come back from the Tampermonkey menu if you ever want them. 9.9.8: every reply is read once and only once. A reply that keeps writing after a tool step is read when the new text lands instead of going quiet, and nothing already voiced, by read along or an earlier pass, is voiced again. 9.9.9: a new chat opens its mic again: a paused reading's Resume button in a background chat no longer holds the one voice lock, a new chat's mic opens without waiting on lines, and no line plays into an open mic. 9.9.10: YouTube pauses, never just turns down: whenever you talk or Claude talks to you, live or not, whatever the Other tabs pill says. Sports sites still only turn down. 9.9.11: voice cues, from 24 lines to 155, mostly flirty; the new ones play first, and no line repeats until every one has had a turn. 9.9.12: a reply is never read twice when Claude swaps it for a fresh copy, which happened most when HQ wasn't the tab on top. 9.9.13: Claude Code tabs. The press and hold mic opens and closes like a squeeze, Code tabs go green while Claude works and chime when it's your turn, and each tile wears its session's name instead of Claude Code. 9.9.14: forty voices for the voice cues instead of two, never the same voice twice running; and a Claude Code tab opens the mic by itself when Code finishes. 9.9.15: one talker, in order: arriving reads an unheard reply or just opens the mic, other chats' needs you lines wait for the gap after you send, the mic cue waits for live sound, over closes in under half a second, and room noise no longer holds the mic open. 9.9.16: Solo. Work with one chat for a while: the others keep working but go quiet, no lines, chimes or jumps, and when you say unsolo you hear who needs you, in order. Say solo, solo Kelly, or tap the Solo pill on HQ. 9.9.17: Claude Code's mic opens by itself again. Switcheroo listens on Code tabs with Chrome's own speech recognition and types into Code's box, so no click is needed; pause, over and send work as before. 9.9.18: you can see Code's ears: Code's mic glows while Switcheroo listens, so a squeeze never turns it off by mistake; the ears no longer share the mic with a second stream, and every listen is logged. 9.9.19: a looser mic: five seconds of quiet before it closes, and a soft voice counts as talking however loud the room was when it opened. 9.9.20: string along. Say it as the last thing before you go quiet and the mic holds, hot, until you talk again; your new words join the same message and string along never goes out. 9.9.21: spring along and strong along count too, since that's how Chrome hears it sometimes. 9.9.22: Claude's own read aloud is back as the stand in. When ElevenLabs is out of credits, off or not answering, Claude's read aloud reads the reply instead of leaving it on screen; still one talker at a time, and the Mac voice stays off. Turn it off from the Tampermonkey menu. 9.9.23: Claude Code waits its turn. After you send, the mic stays cold until Code has truly finished (five quiet seconds, never sooner than twelve after the send), Code's reply is read back first, and only then does the mic go hot. A reply that lands while the mic is open is read as soon as it closes. 9.9.24: the Switchboard voices are back when ElevenLabs is out. Lines like who needs you speak in the Mac voice instead of only showing on screen, one talker at a time; turn it off from the Tampermonkey menu. 9.9.25: the fast ElevenLabs model, Flash v2.5, reads replies and lines for about half the credits. The natural model is one click away in the Tampermonkey menu; the voice cues stay natural since each is made once. 9.9.26: the split. Claude's own read aloud reads replies, free, and ElevenLabs keeps the short lines: who needs you, the brief, the cues. Replies in ElevenLabs come back from the Tampermonkey menu. 9.9.27: Kokoro, a free voice engine on your Mac. Replies and Switchboard lines speak in a Kokoro voice you pick, with no credits; the saved voice cues play as before. If Kokoro isn't running, lines fall back to ElevenLabs or the Mac voice and replies to Claude's read aloud. 9.9.28: read this page. Say "read this page" or "read the article" and Kokoro reads the last page you clicked into, headline and story only: no menus, ads, captions, related links, summary boxes or bylines. Stop ends it. Or use Read this page aloud in the Tampermonkey menu on the page. 9.9.29: press Read aloud yourself and videos pause or turn down the same as for a reading Switcheroo starts, for as long as it plays; and click into another chat while one is reading and the reading plays to its end instead of stopping. A squeeze or stop in the new chat cuts it off.
 // @match        https://claude.ai/*
 // @match        *://*/*
@@ -367,6 +367,11 @@
   9.9.31: NO MORE BLUETOOTH CRACKLE FROM THE MIC WATCHER. The stream that measures your voice level now asks for
     no echo cancellation, so opening it no longer makes macOS reroute a Bluetooth speaker. Claude's own
     dictation still does that once when it opens.
+  9.9.33: SKIP AHEAD. Say "skip ahead" (or skip forward, jump ahead, fast forward) during Claude's own read
+    aloud, or press Option Shift right arrow, and the reading jumps ahead: 10 seconds if Claude plays it through
+    an audio player, two sentences if it speaks through Chrome's speech engine. A squeeze then "skip ahead" picks
+    a paused reading back up further along. Plain "skip" still drops the reading. The trouble log says which
+    player it found.
   9.9.32: CODE READS WITH ITS OWN BUTTON. On Claude Code, Kokoro and ElevenLabs read the whole turn: every
     in between line, tool note and read along update, which ran up the credits. Now no voice of Switcheroo's
     reads a Code reply. When Code finishes, Switcheroo presses Code's own Read aloud on that reply, the same as
@@ -4747,6 +4752,104 @@
     [...document.querySelectorAll('button, [role="button"]')].filter((b) => !ours(b) &&
     TESTIDS.speak.includes(b.getAttribute('data-testid') || '') && /^(pause|stop)\b/i.test((b.getAttribute('aria-label') || '').trim()));
   const nativePlaying = () => { try { return buttons('pause').length > 0 || nativeBusyBtns().length > 0; } catch (e) { return false; } };
+  // 9.9.33: SKIP AHEAD in Claude's own read aloud. Claude gives no skip, so Switcheroo watches the page's own
+  // players. If Claude plays its voice through an audio player, skip ahead jumps 10 seconds. If it speaks through
+  // Chrome's speech engine, skip ahead cuts two sentences and speaks the rest, with Claude's own handlers carried
+  // over so its button still flips back when the reading ends. The trouble log says which one it found.
+  const PW = (typeof unsafeWindow !== 'undefined' && unsafeWindow) || window;
+  const SK = { media: null, q: [], idx: new WeakMap(), lis: new WeakMap(), dead: new WeakSet(), mine: false, adding: false };
+  try {
+    const MP = PW.HTMLMediaElement && PW.HTMLMediaElement.prototype;
+    if (MP && !MP.__chfSk) {
+      const op = MP.play; MP.__chfSk = 1;
+      MP.play = function () { try { SK.media = this; } catch (e) {} return op.apply(this, arguments); };
+    }
+  } catch (e) {}
+  try {
+    const ss = PW.speechSynthesis, U = PW.SpeechSynthesisUtterance;
+    if (ss && U && !ss.__chfSk) {
+      ss.__chfSk = 1;
+      const sp = ss.speak.bind(ss), cn = ss.cancel.bind(ss), ael = U.prototype.addEventListener;
+      const drop = (u) => { SK.q = SK.q.filter((x) => x !== u); };
+      ss.speak = function (u) {
+        try {
+          if (!SK.mine && u) {
+            SK.q.push(u);
+            SK.adding = true;
+            ael.call(u, 'boundary', (e) => SK.idx.set(u, e.charIndex || 0));
+            ael.call(u, 'end', () => drop(u));
+            ael.call(u, 'error', () => drop(u));
+            SK.adding = false;
+          }
+        } catch (e) { SK.adding = false; }
+        return sp(u);
+      };
+      ss.cancel = function () { if (!SK.mine) SK.q = []; return cn(); };
+      U.prototype.addEventListener = function (type, fn, opt) {
+        if (SK.adding) return ael.call(this, type, fn, opt);
+        const u = this, m = SK.lis.get(u) || [];
+        m.push([type, fn, opt]); SK.lis.set(u, m);
+        const w = function (e) { if (SK.dead.has(u)) return; return typeof fn === 'function' ? fn.call(this, e) : (fn && fn.handleEvent ? fn.handleEvent(e) : undefined); };
+        return ael.call(this, type, w, opt);
+      };
+    }
+  } catch (e) {}
+  // an audio player the page is playing (never Switcheroo's own): jump sec ahead within what's loaded
+  function skMedia(sec) {
+    let own = [];
+    try { own = [lineAudio, fb && fb.audio]; } catch (e) {}
+    const cands = [SK.media, ...document.querySelectorAll('audio, video')].filter((a) => a && !a.paused && !a.ended && !own.includes(a));
+    const a = cands[0];
+    if (!a) return false;
+    let to = a.currentTime + sec;
+    if (isFinite(a.duration)) to = Math.min(to, a.duration - 0.25);
+    try { const b = a.buffered; if (b && b.length) to = Math.min(to, b.end(b.length - 1) - 0.1); } catch (e) {}
+    if (to <= a.currentTime + 0.5) return 'edge';
+    a.currentTime = to;
+    return true;
+  }
+  // Chrome speech: cut n sentences from where it is, then speak the rest with Claude's handlers carried over
+  function skSpeech(n) {
+    const ss = PW.speechSynthesis, U = PW.SpeechSynthesisUtterance;
+    if (!ss || !U || !SK.q.length || !(ss.speaking || ss.pending)) return false;
+    const old = SK.q.slice();
+    let ui = 0, pos = SK.idx.get(old[0]) || 0, left = n;
+    while (ui < old.length && left > 0) {
+      const re = /[.!?]+["')\]]*\s+/g; re.lastIndex = pos;
+      const m = re.exec(old[ui].text || '');
+      if (m) pos = m.index + m[0].length; else { ui++; pos = 0; }
+      left--;
+    }
+    if (ui >= old.length) return 'edge';
+    const HANDLERS = ['onstart', 'onend', 'onerror', 'onboundary', 'onpause', 'onresume', 'onmark'];
+    const clones = old.slice(ui).map((u, i) => {
+      const c = new U(i === 0 ? ((u.text || '').slice(pos) || ' ') : u.text);
+      for (const k of ['voice', 'lang', 'rate', 'pitch', 'volume']) { try { if (u[k] != null) c[k] = u[k]; } catch (e) {} }
+      for (const k of HANDLERS) { if (i === 0 && k === 'onstart') continue; try { if (u[k]) c[k] = u[k]; } catch (e) {} }
+      for (const [type, fn, opt] of (SK.lis.get(u) || [])) { if (i === 0 && type === 'start') continue; try { c.addEventListener(type, fn, opt); } catch (e) {} }
+      return c;
+    });
+    for (const u of old) { SK.dead.add(u); for (const k of HANDLERS) { try { u[k] = null; } catch (e) {} } }
+    SK.mine = true; try { ss.cancel(); } catch (e) {} SK.mine = false;
+    SK.q = [];
+    setTimeout(() => { for (const c of clones) { try { ss.speak(c); } catch (e) {} } }, 80);
+    return true;
+  }
+  async function skipAhead(why) {
+    dlog('skip ahead', why || '');
+    if (fb && !onCode()) { toast("Skip ahead works on Claude's own read aloud"); return; }
+    noteMode = false;
+    if (!nativePlaying() || buttons('resume').length) { if (resumeReading()) await sleep(500); }
+    if (!nativePlaying()) { toast('Nothing reading to skip'); dlog('skip ahead', 'nothing reading'); return; }
+    const m = skMedia(10);
+    if (m === true) { dlog('skip ahead', 'audio player, 10 seconds'); toast('Ahead 10 seconds'); return; }
+    const t = skSpeech(2);
+    if (t === true) { dlog('skip ahead', 'chrome speech, two sentences'); toast('Ahead two sentences'); return; }
+    const why2 = m === 'edge' ? 'audio player, nothing loaded past here' : t === 'edge' ? 'chrome speech, on its last sentence' : 'no audio player or speech found (web audio?)';
+    dlog('skip ahead', why2);
+    toast(m === 'edge' || t === 'edge' ? 'Nothing left past this point yet' : "Can't skip this reading yet");
+  }
+  const SKIP_AHEAD = /^(?:(?:skip|jump|move|go|scoot)\s+(?:ahead|forward|forwards)|fast forward|skip (?:a |one )?(?:sentence|bit|little))(?: (?:a bit|a little|some))?(?: please)?$/;
   // 9.9.29: a Read aloud you pressed yourself, and a reading left to finish after you clicked into another chat
   let manualAt = 0, manualSeen = false, manualBtn = null, manualLabel = '', finishing = false;
   function manualReading() {
@@ -8506,6 +8609,7 @@
     if (/^(?:(?:please )?(?:turn|lower|duck) (?:the |my )?(?:videos?|youtube|music) down(?: instead)?|(?:lower|duck) (?:the |my )?(?:videos?|youtube|music)(?: instead)?|(?:videos?|youtube) (?:down|lower|duck)(?: instead)?|(?:don't|dont|do not) pause (?:the )?(?:videos?|youtube|music))(?: please)?$/.test(flat)) return { kind: 'duckMode', m: 'lower' };
     // 9.4.4: a reading is playing: these words drop that reading, wherever the mic happened to be
     // open. Checked before Hold on purpose: away from a reading, "shut up" is still Hold (8.0).
+    if (SKIP_AHEAD.test(flat) && readingAloud()) return { kind: 'skipAhead' };   // 9.9.33
     if (ABORT_SAID.test(flat) && readingAloud()) return { kind: 'abort' };
     // 8.0: HOLD everything, and resume
     if (HOLD_SAID.test(flat)) return { kind: 'hold', meeting: /meeting/.test(flat) };
@@ -8782,6 +8886,7 @@
   async function runCommand(c) {
     dlog('command', c.kind + (c.name ? ' ' + c.name : ''));
     if (c.kind === 'abort') return abortReading('said it');   // 9.4.4
+    if (c.kind === 'skipAhead') return skipAhead('said it');   // 9.9.33
     if ((c.kind === 'allow' || c.kind === 'deny' || c.kind === 'allowApp' || c.kind === 'needApp') && c.here && !voiceApproval()) {
       approval = { id: ME, key: sb.reqKey || '', folder: sb.folder || '', comp: sb.comp || null, name: shortName(chatTitle()), until: 0, voiceUntil: Date.now() + 5000 };
     }
@@ -10714,6 +10819,7 @@
     const teach = { Digit1: 'mic', Digit2: 'stop', Digit3: 'speak', Digit4: 'allow', Digit5: 'halt' }[e.code];
     if (teach) { e.preventDefault(); teaching = teach; toast('Click the ' + TEACH_NAMES[teach] + ' button now'); return; }
     if (e.code === 'KeyN') { e.preventDefault(); jumpNext(true); return; }
+    if (e.code === 'ArrowRight' && readingAloud()) { e.preventDefault(); skipAhead('keys'); return; }   // 9.9.33
     if (e.code === 'KeyV') { e.preventDefault(); if (DK.on) deckStop(false); else deckStart('keys'); return; }   // 7.9
     if (e.code === 'KeyP' && ag.audio) { e.preventDefault(); if (agPlaying()) agPause(); else agPlay(); return; }
     if (e.code === 'KeyJ' && ag.audio) { e.preventDefault(); ag.audio.currentTime = Math.max(0, ag.audio.currentTime - 10); ag.ended = false; paintAgenda(); return; }
