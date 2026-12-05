@@ -4,6 +4,10 @@ Hands free Claude in Chrome: dictation, read aloud, a switchboard for every Clau
 
 Install or update: open [switcheroo.user.js](https://raw.githubusercontent.com/a-mandel/switcheroo/main/switcheroo.user.js) with Tampermonkey installed. Tampermonkey keeps it current from this repo on its own. Say "update Switcheroo" to check right away.
 
+## Code sends again (9.9.34)
+
+On Claude Code your words landed in the box, the mic closed, and nothing went out. Code's Send button is now labeled just Send, and Switcheroo only knew it as Send message, so it never found a button to press. Now it finds Code's Send by that label, and if your words are still sitting in the box a second after the press, it presses Enter in the box. The trouble log says which one sent.
+
 ## Skip ahead (9.9.33)
 
 Say "skip ahead" (or skip forward, jump ahead, fast forward) while Claude's own read aloud is playing, or press Option Shift right arrow. The reading jumps ahead: about 10 seconds if Claude plays it through an audio player, two sentences if it speaks through Chrome's speech engine. A squeeze then "skip ahead" picks a paused reading back up further along. Plain "skip" still drops the reading. The trouble log notes which player it found.
