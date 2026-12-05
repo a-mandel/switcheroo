@@ -4,6 +4,10 @@ Hands free Claude in Chrome: dictation, read aloud, a switchboard for every Clau
 
 Install or update: open [switcheroo.user.js](https://raw.githubusercontent.com/a-mandel/switcheroo/main/switcheroo.user.js) with Tampermonkey installed. Tampermonkey keeps it current from this repo on its own. Say "update Switcheroo" to check right away.
 
+## Threads get your words (9.9.35)
+
+A Claude Code project page can show two prompt boxes at once: the project's own and an open thread's, each with its own Send. Switcheroo always took the first box on the page and the last Send, so it typed into one and pressed the other, and nothing went out. Now the box you clicked or typed in last is the one it writes to, and the Send it presses is that box's own. With nothing clicked yet, an open thread's box wins, since it's the one beside the conversation you're in.
+
 ## Code sends again (9.9.34)
 
 On Claude Code your words landed in the box, the mic closed, and nothing went out. Code's Send button is now labeled just Send, and Switcheroo only knew it as Send message, so it never found a button to press. Now it finds Code's Send by that label, and if your words are still sitting in the box a second after the press, it presses Enter in the box. The trouble log says which one sent.
