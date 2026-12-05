@@ -4,6 +4,12 @@ Hands free Claude in Chrome: dictation, read aloud, a switchboard for every Clau
 
 Install or update: open [switcheroo.user.js](https://raw.githubusercontent.com/a-mandel/switcheroo/main/switcheroo.user.js) with Tampermonkey installed. Tampermonkey keeps it current from this repo on its own. Say "update Switcheroo" to check right away.
 
+## Code reads with its own button (9.9.32)
+
+On Claude Code, Switcheroo no longer reads replies in Kokoro or ElevenLabs. Those read the whole turn, every in between line and tool note, and read along voiced each step as Code worked. Now, when Code finishes, Switcheroo presses Code's own Read aloud on that reply, the speaker icon under it, and the mic opens when it ends. Read along is off on Code. Plain chats read exactly as before.
+
+Your mic now cuts Code off. Before, Code's read aloud kept talking with your mic hot. Now any live mic on a Code tab, a squeeze, Switcheroo's ears, or Code's hold mic pressed by hand, pauses the Code reading. A squeeze note still picks the reading back up after; anything else drops it for good.
+
 ## No more Bluetooth crackle from the mic watcher (9.9.31)
 
 The stream Switcheroo opens to measure your voice level now turns off echo cancellation. With it on, macOS rerouted Bluetooth speakers every time the mic went hot, which crackled. Claude's own dictation still causes one short crackle when it opens on Bluetooth.
