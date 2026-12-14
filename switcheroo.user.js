@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         Claude Hands Free Text Mode
 // @namespace    andre.mandel
-// @version      9.9.37
-// @description  Hands free dictation and read aloud for claude.ai, an agenda review player, and the Switchboard: a traffic light tile for every Claude tab, chimes when a chat needs you, voice commands to move between chats, and a squeeze to allow once. 7.9: ballot cards by voice, and Swipe Deck hands free. 8.0: Hold stops every response in every tab until you resume, and screen mode has a control panel. 8.1: Switcheroo. Screen mode (HQ) answers approvals and question cards with a click, runs the Swipe Deck over the pie, glows the sentence being read, and the pie's center plays and pauses everything; arriving in a chat reads its last reply. 8.3: videos in other tabs pause while you and Claude talk, and play on in the quiet. 8.7: HQ takes files and typing, and updates Claude sends mid task are read as they land. 8.8: one model for every open chat, by voice ("all chats to Sonnet") or from the HQ model pills. 8.9: Boot. The Switcheroo Chrome launcher opens HQ with your 10 most recent chats behind it and the mic ready, no clicks; or say "boot up". 8.9.1: "stop, new chat in Alder" works: a lead in no longer hides a command, and new chat finds every project, not just the sidebar. 8.9.2: the mic bell is now the Long bell, struck three times so the AirPods can't clip it. 8.9.3: Retro, a third HQ look: sunset sky, a neon floor rolling toward you, chrome type. Click Look on the control panel, or say "retro look". 9.0: Chief of Staff joins HQ as the COS wedge and panel, and a fourth look, night drive, from the board. Say chief for the brief, what needs me for Start Here, done two to close a thread, undo to reopen it. 9.0.1: fifty looks. Each push of Look steps to the next one (right click goes back); say "next look", "previous look", "random look" or a look by name. And "next, over" heard as "next server" still jumps. 9.1: the CHxTLD Outbox joins HQ as the OUT wedge, and a click opens your drafts over the pie to read and edit; edits save back to the Outbox. Say "outbox" to hear them, "read draft two" to hear one. Nothing sends from HQ. 9.2: a View pill with eleven ways to draw your chats, a Look pill with a picker and favorites, two hand sketched looks, and Chief of Staff one tap away with Open chat on every Start Here card. 9.3: looks run dark to light, so stepping never jumps from black to white, and a change fades instead of cutting. Retro Sky, a retro futurist look whose sky follows the time of day. Follow the clock picks from your favorites by daylight; say "follow the clock". 9.4: a second Outbox, ANDRÉ MANDEL, on its own letterhead beside the CHxTLD one, both one tap away on the pill rail ("mandel outbox"); and ten new looks: Trace, Marker, Charcoal, Chalkboard, Funnies, Space Opera, Overdrive, Dime Novel, Desert Neon, Bunker. 9.4.1: Chief of Staff wears HQ's look; Night drive keeps the board's own. 9.4.3: the model pills sit in the control panel's header, so nothing falls off the bottom of HQ, and a short window scales HQ down instead of cutting it off. 9.5: HQ holds the AirPods press, so the chats window can be minimized. 9.6: double press is a new chat in this project, triple press is the next chat waiting. 9.7: a voice per project: Mississippi Nikola, Walsh Hank, Haynes Jamieson, Kelly Samantha, and Eleanor for any other chat. 9.7.1: the natural ElevenLabs model, normal speed, and HQ's own lines keep your old voice. 9.7.2: mic sound 22, Voices: a woman's voice says one of 24 short lines when the mic opens, a different one each time. 9.7.3: every chat back to Annika; per project voices are off until you add one. 9.7.4: one voice everywhere, picked from your ElevenLabs library by name. 9.9.4: mute, a fourth rule for sites whose player hides from Switcheroo; with the Switcheroo Tabs extension the whole tab mutes while we talk. 9.9.5: the Outboxes open only when you tap their pills, and an ElevenLabs refusal says why and which key. 9.9.6: the voice never reads code, the gray tool and status lines, tables, paths, file names or raw links, and replies stop after the first paragraph (about 60 words) to ask "Keep going?"; yes for the rest, no or silence to stop. 9.9.7: one voice. Only ElevenLabs talks: the Mac voice and Claude's own read aloud no longer step in when ElevenLabs fails (a line shows on screen instead), and a talk lock across every Claude tab and HQ means nothing starts while something else is speaking. Backup voices come back from the Tampermonkey menu if you ever want them. 9.9.8: every reply is read once and only once. A reply that keeps writing after a tool step is read when the new text lands instead of going quiet, and nothing already voiced, by read along or an earlier pass, is voiced again. 9.9.9: a new chat opens its mic again: a paused reading's Resume button in a background chat no longer holds the one voice lock, a new chat's mic opens without waiting on lines, and no line plays into an open mic. 9.9.10: YouTube pauses, never just turns down: whenever you talk or Claude talks to you, live or not, whatever the Other tabs pill says. Sports sites still only turn down. 9.9.11: voice cues, from 24 lines to 155, mostly flirty; the new ones play first, and no line repeats until every one has had a turn. 9.9.12: a reply is never read twice when Claude swaps it for a fresh copy, which happened most when HQ wasn't the tab on top. 9.9.13: Claude Code tabs. The press and hold mic opens and closes like a squeeze, Code tabs go green while Claude works and chime when it's your turn, and each tile wears its session's name instead of Claude Code. 9.9.14: forty voices for the voice cues instead of two, never the same voice twice running; and a Claude Code tab opens the mic by itself when Code finishes. 9.9.15: one talker, in order: arriving reads an unheard reply or just opens the mic, other chats' needs you lines wait for the gap after you send, the mic cue waits for live sound, over closes in under half a second, and room noise no longer holds the mic open. 9.9.16: Solo. Work with one chat for a while: the others keep working but go quiet, no lines, chimes or jumps, and when you say unsolo you hear who needs you, in order. Say solo, solo Kelly, or tap the Solo pill on HQ. 9.9.17: Claude Code's mic opens by itself again. Switcheroo listens on Code tabs with Chrome's own speech recognition and types into Code's box, so no click is needed; pause, over and send work as before. 9.9.18: you can see Code's ears: Code's mic glows while Switcheroo listens, so a squeeze never turns it off by mistake; the ears no longer share the mic with a second stream, and every listen is logged. 9.9.19: a looser mic: five seconds of quiet before it closes, and a soft voice counts as talking however loud the room was when it opened. 9.9.20: string along. Say it as the last thing before you go quiet and the mic holds, hot, until you talk again; your new words join the same message and string along never goes out. 9.9.21: spring along and strong along count too, since that's how Chrome hears it sometimes. 9.9.22: Claude's own read aloud is back as the stand in. When ElevenLabs is out of credits, off or not answering, Claude's read aloud reads the reply instead of leaving it on screen; still one talker at a time, and the Mac voice stays off. Turn it off from the Tampermonkey menu. 9.9.23: Claude Code waits its turn. After you send, the mic stays cold until Code has truly finished (five quiet seconds, never sooner than twelve after the send), Code's reply is read back first, and only then does the mic go hot. A reply that lands while the mic is open is read as soon as it closes. 9.9.24: the Switchboard voices are back when ElevenLabs is out. Lines like who needs you speak in the Mac voice instead of only showing on screen, one talker at a time; turn it off from the Tampermonkey menu. 9.9.25: the fast ElevenLabs model, Flash v2.5, reads replies and lines for about half the credits. The natural model is one click away in the Tampermonkey menu; the voice cues stay natural since each is made once. 9.9.26: the split. Claude's own read aloud reads replies, free, and ElevenLabs keeps the short lines: who needs you, the brief, the cues. Replies in ElevenLabs come back from the Tampermonkey menu. 9.9.27: Kokoro, a free voice engine on your Mac. Replies and Switchboard lines speak in a Kokoro voice you pick, with no credits; the saved voice cues play as before. If Kokoro isn't running, lines fall back to ElevenLabs or the Mac voice and replies to Claude's read aloud. 9.9.28: read this page. Say "read this page" or "read the article" and Kokoro reads the last page you clicked into, headline and story only: no menus, ads, captions, related links, summary boxes or bylines. Stop ends it. Or use Read this page aloud in the Tampermonkey menu on the page. 9.9.29: press Read aloud yourself and videos pause or turn down the same as for a reading Switcheroo starts, for as long as it plays; and click into another chat while one is reading and the reading plays to its end instead of stopping. A squeeze or stop in the new chat cuts it off. 9.9.34: Claude Code sends again. Your words landed in Code's box and sat there; now they go out. 9.9.35: threads. A Code project page shows two prompt boxes, the main one and an open thread's; Switcheroo wrote into one and pressed the other's Send. Now it writes and sends in the box you're working in, and with no click, the thread's. 9.9.36: no more ElevenLabs. Switcheroo never calls ElevenLabs or spends its credits: Kokoro speaks lines and replies, the Mac voice stands in for lines when Kokoro is down, Claude's read aloud for replies. Voice cues already saved still play. 9.9.37: Kokoro only. Read while working is off, so only the finished reply is read and Claude's in between notes never are; the mic opens after every reply, even one already heard; and Switchboard lines wait for Kokoro instead of switching to the Mac voice.
+// @version      9.9.38
+// @description  Hands free dictation and read aloud for claude.ai, an agenda review player, and the Switchboard: a traffic light tile for every Claude tab, chimes when a chat needs you, voice commands to move between chats, and a squeeze to allow once. 7.9: ballot cards by voice, and Swipe Deck hands free. 8.0: Hold stops every response in every tab until you resume, and screen mode has a control panel. 8.1: Switcheroo. Screen mode (HQ) answers approvals and question cards with a click, runs the Swipe Deck over the pie, glows the sentence being read, and the pie's center plays and pauses everything; arriving in a chat reads its last reply. 8.3: videos in other tabs pause while you and Claude talk, and play on in the quiet. 8.7: HQ takes files and typing, and updates Claude sends mid task are read as they land. 8.8: one model for every open chat, by voice ("all chats to Sonnet") or from the HQ model pills. 8.9: Boot. The Switcheroo Chrome launcher opens HQ with your 10 most recent chats behind it and the mic ready, no clicks; or say "boot up". 8.9.1: "stop, new chat in Alder" works: a lead in no longer hides a command, and new chat finds every project, not just the sidebar. 8.9.2: the mic bell is now the Long bell, struck three times so the AirPods can't clip it. 8.9.3: Retro, a third HQ look: sunset sky, a neon floor rolling toward you, chrome type. Click Look on the control panel, or say "retro look". 9.0: Chief of Staff joins HQ as the COS wedge and panel, and a fourth look, night drive, from the board. Say chief for the brief, what needs me for Start Here, done two to close a thread, undo to reopen it. 9.0.1: fifty looks. Each push of Look steps to the next one (right click goes back); say "next look", "previous look", "random look" or a look by name. And "next, over" heard as "next server" still jumps. 9.1: the CHxTLD Outbox joins HQ as the OUT wedge, and a click opens your drafts over the pie to read and edit; edits save back to the Outbox. Say "outbox" to hear them, "read draft two" to hear one. Nothing sends from HQ. 9.2: a View pill with eleven ways to draw your chats, a Look pill with a picker and favorites, two hand sketched looks, and Chief of Staff one tap away with Open chat on every Start Here card. 9.3: looks run dark to light, so stepping never jumps from black to white, and a change fades instead of cutting. Retro Sky, a retro futurist look whose sky follows the time of day. Follow the clock picks from your favorites by daylight; say "follow the clock". 9.4: a second Outbox, ANDRÉ MANDEL, on its own letterhead beside the CHxTLD one, both one tap away on the pill rail ("mandel outbox"); and ten new looks: Trace, Marker, Charcoal, Chalkboard, Funnies, Space Opera, Overdrive, Dime Novel, Desert Neon, Bunker. 9.4.1: Chief of Staff wears HQ's look; Night drive keeps the board's own. 9.4.3: the model pills sit in the control panel's header, so nothing falls off the bottom of HQ, and a short window scales HQ down instead of cutting it off. 9.5: HQ holds the AirPods press, so the chats window can be minimized. 9.6: double press is a new chat in this project, triple press is the next chat waiting. 9.7: a voice per project: Mississippi Nikola, Walsh Hank, Haynes Jamieson, Kelly Samantha, and Eleanor for any other chat. 9.7.1: the natural ElevenLabs model, normal speed, and HQ's own lines keep your old voice. 9.7.2: mic sound 22, Voices: a woman's voice says one of 24 short lines when the mic opens, a different one each time. 9.7.3: every chat back to Annika; per project voices are off until you add one. 9.7.4: one voice everywhere, picked from your ElevenLabs library by name. 9.9.4: mute, a fourth rule for sites whose player hides from Switcheroo; with the Switcheroo Tabs extension the whole tab mutes while we talk. 9.9.5: the Outboxes open only when you tap their pills, and an ElevenLabs refusal says why and which key. 9.9.6: the voice never reads code, the gray tool and status lines, tables, paths, file names or raw links, and replies stop after the first paragraph (about 60 words) to ask "Keep going?"; yes for the rest, no or silence to stop. 9.9.7: one voice. Only ElevenLabs talks: the Mac voice and Claude's own read aloud no longer step in when ElevenLabs fails (a line shows on screen instead), and a talk lock across every Claude tab and HQ means nothing starts while something else is speaking. Backup voices come back from the Tampermonkey menu if you ever want them. 9.9.8: every reply is read once and only once. A reply that keeps writing after a tool step is read when the new text lands instead of going quiet, and nothing already voiced, by read along or an earlier pass, is voiced again. 9.9.9: a new chat opens its mic again: a paused reading's Resume button in a background chat no longer holds the one voice lock, a new chat's mic opens without waiting on lines, and no line plays into an open mic. 9.9.10: YouTube pauses, never just turns down: whenever you talk or Claude talks to you, live or not, whatever the Other tabs pill says. Sports sites still only turn down. 9.9.11: voice cues, from 24 lines to 155, mostly flirty; the new ones play first, and no line repeats until every one has had a turn. 9.9.12: a reply is never read twice when Claude swaps it for a fresh copy, which happened most when HQ wasn't the tab on top. 9.9.13: Claude Code tabs. The press and hold mic opens and closes like a squeeze, Code tabs go green while Claude works and chime when it's your turn, and each tile wears its session's name instead of Claude Code. 9.9.14: forty voices for the voice cues instead of two, never the same voice twice running; and a Claude Code tab opens the mic by itself when Code finishes. 9.9.15: one talker, in order: arriving reads an unheard reply or just opens the mic, other chats' needs you lines wait for the gap after you send, the mic cue waits for live sound, over closes in under half a second, and room noise no longer holds the mic open. 9.9.16: Solo. Work with one chat for a while: the others keep working but go quiet, no lines, chimes or jumps, and when you say unsolo you hear who needs you, in order. Say solo, solo Kelly, or tap the Solo pill on HQ. 9.9.17: Claude Code's mic opens by itself again. Switcheroo listens on Code tabs with Chrome's own speech recognition and types into Code's box, so no click is needed; pause, over and send work as before. 9.9.18: you can see Code's ears: Code's mic glows while Switcheroo listens, so a squeeze never turns it off by mistake; the ears no longer share the mic with a second stream, and every listen is logged. 9.9.19: a looser mic: five seconds of quiet before it closes, and a soft voice counts as talking however loud the room was when it opened. 9.9.20: string along. Say it as the last thing before you go quiet and the mic holds, hot, until you talk again; your new words join the same message and string along never goes out. 9.9.21: spring along and strong along count too, since that's how Chrome hears it sometimes. 9.9.22: Claude's own read aloud is back as the stand in. When ElevenLabs is out of credits, off or not answering, Claude's read aloud reads the reply instead of leaving it on screen; still one talker at a time, and the Mac voice stays off. Turn it off from the Tampermonkey menu. 9.9.23: Claude Code waits its turn. After you send, the mic stays cold until Code has truly finished (five quiet seconds, never sooner than twelve after the send), Code's reply is read back first, and only then does the mic go hot. A reply that lands while the mic is open is read as soon as it closes. 9.9.24: the Switchboard voices are back when ElevenLabs is out. Lines like who needs you speak in the Mac voice instead of only showing on screen, one talker at a time; turn it off from the Tampermonkey menu. 9.9.25: the fast ElevenLabs model, Flash v2.5, reads replies and lines for about half the credits. The natural model is one click away in the Tampermonkey menu; the voice cues stay natural since each is made once. 9.9.26: the split. Claude's own read aloud reads replies, free, and ElevenLabs keeps the short lines: who needs you, the brief, the cues. Replies in ElevenLabs come back from the Tampermonkey menu. 9.9.27: Kokoro, a free voice engine on your Mac. Replies and Switchboard lines speak in a Kokoro voice you pick, with no credits; the saved voice cues play as before. If Kokoro isn't running, lines fall back to ElevenLabs or the Mac voice and replies to Claude's read aloud. 9.9.28: read this page. Say "read this page" or "read the article" and Kokoro reads the last page you clicked into, headline and story only: no menus, ads, captions, related links, summary boxes or bylines. Stop ends it. Or use Read this page aloud in the Tampermonkey menu on the page. 9.9.29: press Read aloud yourself and videos pause or turn down the same as for a reading Switcheroo starts, for as long as it plays; and click into another chat while one is reading and the reading plays to its end instead of stopping. A squeeze or stop in the new chat cuts it off. 9.9.34: Claude Code sends again. Your words landed in Code's box and sat there; now they go out. 9.9.35: threads. A Code project page shows two prompt boxes, the main one and an open thread's; Switcheroo wrote into one and pressed the other's Send. Now it writes and sends in the box you're working in, and with no click, the thread's. 9.9.36: no more ElevenLabs. Switcheroo never calls ElevenLabs or spends its credits: Kokoro speaks lines and replies, the Mac voice stands in for lines when Kokoro is down, Claude's read aloud for replies. Voice cues already saved still play. 9.9.37: Kokoro only. Read while working is off, so only the finished reply is read and Claude's in between notes never are; the mic opens after every reply, even one already heard; and Switchboard lines wait for Kokoro instead of switching to the Mac voice. 9.9.38: Claude Duet. Duet tabs read Claude's finished messages in Kokoro and then open the mic; Switcheroo listens with its own ears, types into Duet's box, and sends.
 // @match        https://claude.ai/*
 // @match        *://*/*
 // @require      https://cdn.jsdelivr.net/npm/@mozilla/readability@0.6.0/Readability.js
@@ -367,6 +367,11 @@
   9.9.31: NO MORE BLUETOOTH CRACKLE FROM THE MIC WATCHER. The stream that measures your voice level now asks for
     no echo cancellation, so opening it no longer makes macOS reroute a Bluetooth speaker. Claude's own
     dictation still does that once when it opens.
+  9.9.38: CLAUDE DUET. claude.ai/duet is its own page: a plain text box, a press and hold mic like Code's, and Claude
+    answering in message bubbles with no Read aloud button. On Duet, Switcheroo listens with its own ears (the
+    same as Code), types what it hears into Duet's box and sends with Send or Enter. After a send the mic stays
+    cold until Duet's typing bubble is gone and Claude's messages have held still; then every new message since
+    your last one is read in Kokoro, once, and the mic opens. Code and plain chats are unchanged.
   9.9.37: KOKORO ONLY, AND THE MIC AFTER EVERY REPLY. Read while working voiced Claude's in between notes (the
     gray thinking lines) as it worked, then counted the reply as heard, so the finished reply was skipped and
     the mic, which opens when a reading ends, never came on. Read while working is now off (the HQ pill turns
@@ -4537,6 +4542,11 @@
   // working shows on its own flag, and Send lives in its own cell. Everything here only runs on /code,
   // so a plain chat behaves exactly as it did.
   const onCode = () => /^\/code(\/|$)/.test(location.pathname);
+  // 9.9.38: CLAUDE DUET. Same press and hold mic and Enter send as Code, so Duet borrows Code's ears and send.
+  // Its replies are message bubbles with no Read aloud button, so Duet has its own reader (duetTick, below).
+  const onDuet = () => /^\/duet(\/|$)/.test(location.pathname);
+  const onHold = () => onCode() || onDuet();
+  const DUET_SAY = '[role="article"] [data-side="agent"][data-part="bare-words"] [data-cds="Prose"]';
   const CODE_MIC = 'button[aria-label="Press and hold to record"], button[aria-keyshortcuts="Shift+F10"]';
   let codeHold = null;   // { el, at, key }
   const codeMicEl = () => [...document.querySelectorAll(CODE_MIC)].filter((b) => !ours(b) && visible(b)).pop() || null;
@@ -4709,7 +4719,7 @@
     const hidden = kind === 'pause' || kind === 'resume';
     // 9.9.13: on Claude Code the one hold mic is the mic, the finish and the cancel. Pressing it holds;
     // finishing or cancelling lets go. Every caller clicks what this returns, so the click is pointed there.
-    if (onCode()) {
+    if (onHold()) {   // 9.9.38: Duet too
       const cm = codeMicEl();
       // 9.9.17: Switcheroo's own ears are the mic on Code. Code's hold mic only counts when you press it yourself
       if (kind === 'mic') {
@@ -4911,7 +4921,7 @@
   }
   // 9.9.35: a Code project page can hold two prompt boxes, the project's and an open thread's. The box you
   // were last in wins; with none yet, the last one on the page (an open thread's). One box: same as before.
-  const BOX_SEL = '[data-testid="chat-input"], [data-testid="code-prompt-input"], div.ProseMirror[contenteditable="true"]';   // 9.9.13
+  const BOX_SEL = '[data-testid="chat-input"], [data-testid="code-prompt-input"], div.ProseMirror[contenteditable="true"], textarea[data-cds="ChatComposerEditor"]';   // 9.9.13 (9.9.38: Duet's box)
   let lastBox = null;
   document.addEventListener('focusin', (e) => {
     try { const t = e.target, all = [...document.querySelectorAll(BOX_SEL)]; const b = all.find((x) => x === t || x.contains(t)); if (b && !ours(b)) lastBox = b; } catch (x) {}
@@ -4938,6 +4948,7 @@
   }
   const composerText = () => {
     const c = composer();
+    if (c && (c.tagName === 'TEXTAREA' || c.tagName === 'INPUT')) return String(c.value || '').trim();   // 9.9.38: Duet's box
     return c ? c.innerText.trim() : '';
   };
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -5707,10 +5718,12 @@
   }
 
   function replies() {
+    if (onDuet()) return duetSays();   // 9.9.38
     const a = document.querySelectorAll('[data-testid="assistant-message"]');
     return a.length ? a : document.querySelectorAll('[data-is-streaming]');
   }
   function isWorking() {
+    if (onDuet() && duetWorking()) return true;   // 9.9.38
     if (document.querySelector('[data-is-streaming="true"]')) return true;
     if (document.querySelector('[data-testid="code-working-line"][data-turn-working="true"]')) return true;   // 9.9.13: Claude Code
     return buttons('halt').length > 0;
@@ -9921,7 +9934,7 @@
     try {
       // 9.9.18: Code's ears hold the mic themselves; a second stream beside them (with the AirPods' processing
       // turned off) left them hearing nothing. On Code the watcher goes by the words alone
-      ears = onCode() && CE.on;
+      ears = onHold() && CE.on;   // 9.9.38: Duet too
       let an = null, buf = null;
       if (!ears) {
         stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });   // 9.9.31: no processing at all. This stream only reads your level, and echo cancellation makes macOS reroute Bluetooth speakers, which crackles
@@ -10024,13 +10037,13 @@
       if (send && !send.disabled && composerText().length > 0) {
         dlog('script sends', composerText());
         send.click();
-        if (onCode()) await codeEnterIfStuck();   // 9.9.34
+        if (onHold()) await codeEnterIfStuck();   // 9.9.34 (9.9.38: Duet too)
         toast('Sent');
         return;
       }
     }
     // 9.9.34: no Send button found on Code, but words are waiting: Enter sends them
-    if (onCode() && composerText()) { dlog('code send', 'no button found, pressing Enter'); codeEnter(); toast('Sent'); return; }
+    if (onHold() && composerText()) { dlog('code send', 'no button found, pressing Enter'); codeEnter(); toast('Sent'); return; }
     toast('Nothing to send');
   }
 
@@ -10207,6 +10220,82 @@
     if (Date.now() - beatSince >= 1200) maybeAutoRead();
   }, 400);
 
+  // 9.9.38: CLAUDE DUET READER. Duet answers in message bubbles and has no Read aloud button, so the reader above
+  // never fires there. This one waits until Duet's typing bubble is gone and Claude's words since your last
+  // message have held still, reads only the bubbles not read before (Kokoro, the usual cap and Keep going?),
+  // then lets the mic follow the reading the usual way. Nothing here runs off /duet.
+  const DUET_STILL_MS = 1800;
+  function duetSays() {
+    try {
+      return [...document.querySelectorAll(DUET_SAY)].filter((e) => !ours(e) &&
+        !e.closest('[data-part="referenced-bubble"], [data-testid="messages-thread-quote-words"], [aria-hidden="true"], [inert]'));
+    } catch (e) { return []; }
+  }
+  function duetWorking() {
+    try {
+      const w = document.querySelector('[data-part="wait-bubble"]');
+      return !!w && w.getBoundingClientRect().height > 2;   // Duet keeps it at height 0 while idle
+    } catch (e) { return false; }
+  }
+  // Claude's words since your last message, oldest first
+  function duetTurn() {
+    const says = duetSays();
+    const mine = [...document.querySelectorAll('[role="article"] [data-side="user"]')];
+    const lastMine = mine[mine.length - 1];
+    if (!lastMine) return says;
+    return says.filter((e) => !!(lastMine.compareDocumentPosition(e) & Node.DOCUMENT_POSITION_FOLLOWING));
+  }
+  const duet = { path: null, sig: '', since: 0, ready: false };
+  function duetMarkAll(why) {
+    duetSays().forEach((e) => { readEls.add(e); try { markOffered(e, sentencesOf(replyText(e))); } catch (x) {} });
+    duet.ready = true; duet.sig = ''; duet.since = 0;
+    dlog('duet', 'messages on screen marked as heard (' + why + ')');
+  }
+  function duetTick() {
+    if (!onDuet()) { duet.path = null; duet.ready = false; return; }
+    if (duet.path !== location.pathname) {   // arrived in Duet or switched channel: what's on screen is old news
+      duet.path = location.pathname; duet.ready = false;
+      setTimeout(() => { if (onDuet() && duet.path === location.pathname) duetMarkAll('arrived'); }, 1500);
+      return;
+    }
+    if (!duet.ready || tabOff || !cfg.autoRead) return;
+    const turn = duetTurn();
+    const sig = turn.length + ':' + turn.map((e) => (e.innerText || '').length).join(',');
+    if (sig !== duet.sig) { duet.sig = sig; duet.since = Date.now(); return; }
+    if (duetWorking()) { duet.since = Date.now(); return; }
+    if (Date.now() - duet.since < DUET_STILL_MS) return;
+    if (buttons('stop').length || CE.on) return;   // you're talking; it's read once the mic closes
+    const fresh = turn.filter((e) => !readEls.has(e));
+    const grown = turn.filter((e) => readEls.has(e));
+    let ss = [];
+    for (const e of fresh) { readEls.add(e); const s1 = sentencesOf(replyText(e)); ss = ss.concat(s1); markOffered(e, s1); }
+    for (const e of grown) {   // a message that got longer: only its new sentences
+      let s1; try { s1 = sentencesOf(replyText(e)); } catch (x) { continue; }
+      const b = boxOf(e);
+      const add = s1.filter((x) => !inSet(b.offered, x) && !inSet(b.said, x));
+      markOffered(e, s1);
+      ss = ss.concat(add);
+    }
+    if (!fresh.length && !ss.length) return;
+    codeHush.done = true;   // Claude finished: the mic may open after the reading
+    const lastEl = turn[turn.length - 1];
+    const head = headOf(lastEl);
+    if (!ss.length || heardBefore(head)) { dlog('duet', 'nothing new to read'); if (cfg.autoListen && ownsFloor() && !fbActive()) yourTurn(); return; }
+    if (held) { dlog('duet', 'new message, on hold, not read'); markHeard(head, true); return; }
+    if (!ownsFloor()) { dlog('duet', 'new message, not the floor'); markHeard(head, true); return; }
+    if (!elReplyReady()) { dlog('duet', 'Kokoro not ready, message left on screen'); markHeard(head, true); if (cfg.autoListen && !fbActive()) yourTurn(); return; }
+    markHeard(head);
+    const cut = capParts(partsOf(ss, 180, 600), READ_CAP);
+    dlog('duet read', ss.length + ' sentences: ' + (ss[0] || '').slice(0, 50));
+    if (!cut.now.length) return;
+    moreRead = null;
+    fbStop();
+    fb = { engine: 'el', parts: cut.now, i: 0, paused: false, gen: 0, audio: null, audioIdx: -1, cache: [], more: cut.more, el: lastEl, lastBlock: null };
+    readKickAt = Date.now();
+    fbPlay();
+  }
+  setInterval(() => { try { duetTick(); } catch (e) { dlog('duet error', e && e.message); } }, 500);
+
   // your turn mode: check a few times a second whether Claude just finished reading.
   // (Polling, because Claude sometimes flips Pause back to Read aloud without a DOM swap.)
   setInterval(() => {
@@ -10252,12 +10341,12 @@
   const HUSH_MIN_MS = 12000, CODE_IDLE_MS = 5000, HUSH_MAX_MS = 180000;
   const codeHush = { at: 0, done: true, gen: 0 };
   function codeSent(how) {
-    if (!onCode()) return;
+    if (!onHold()) return;   // 9.9.38: Duet too
     codeHush.at = Date.now(); codeHush.done = false; codeHush.gen++;
     dlog('code sent, mic on hush', how);
   }
   function codeHushed() {
-    if (!onCode() || codeHush.done || !codeHush.at) return false;
+    if (!onHold() || codeHush.done || !codeHush.at) return false;   // 9.9.38: Duet too
     const age = Date.now() - codeHush.at;
     if (age > HUSH_MAX_MS) { codeHush.done = true; dlog('code hush timed out'); return false; }
     return true;
@@ -10769,7 +10858,7 @@
 
   // 9.9.23: Enter in Code's box sends too
   document.addEventListener('keydown', (e) => {
-    if (e.key !== 'Enter' || e.shiftKey || e.isComposing || !onCode()) return;
+    if (e.key !== 'Enter' || e.shiftKey || e.isComposing || !onHold()) return;   // 9.9.38: Duet too
     const c = composer();
     if (c && e.target && (e.target === c || c.contains(e.target)) && composerText()) codeSent('enter');
   }, true);

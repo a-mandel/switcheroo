@@ -4,6 +4,10 @@ Hands free Claude in Chrome: dictation, read aloud, a switchboard for every Clau
 
 Install or update: open [switcheroo.user.js](https://raw.githubusercontent.com/a-mandel/switcheroo/main/switcheroo.user.js) with Tampermonkey installed. Tampermonkey keeps it current from this repo on its own. Say "update Switcheroo" to check right away.
 
+## Claude Duet (9.9.38)
+
+Switcheroo now runs Claude Duet in text mode, hands free. On claude.ai/duet it listens with its own ears, the same as on Claude Code, types what you say into Duet's box, and sends it when you say over or go quiet. The mic stays cold while Duet's typing bubble shows. Once Claude's messages hold still, every new one since yours is read once in Kokoro, and then the mic opens. Code tabs and plain chats work exactly as before.
+
 ## Threads get your words (9.9.35)
 
 A Claude Code project page can show two prompt boxes at once: the project's own and an open thread's, each with its own Send. Switcheroo always took the first box on the page and the last Send, so it typed into one and pressed the other, and nothing went out. Now the box you clicked or typed in last is the one it writes to, and the Send it presses is that box's own. With nothing clicked yet, an open thread's box wins, since it's the one beside the conversation you're in.
@@ -153,6 +157,9 @@ Every build is checked against this list. A build that fails any line does not s
 20. On a Claude Code tab, the mic stays cold after a send until Code finishes, Code's reply is read aloud, then the mic opens.
 21. A Code reply that lands while the mic is open is read once the mic closes.
 22. With ElevenLabs out, a Switchboard line speaks in the Mac voice and never overlaps a reading.
+23. On a Duet tab, your words land in Duet's box and go out with no click.
+24. On a Duet tab, the mic stays cold while Duet's typing bubble shows; Claude's new messages are read once in Kokoro, then the mic opens.
+25. Arriving in Duet or switching channels never reads the messages already on screen.
 
 ## Fewer words, fewer credits (9.9.6)
 
